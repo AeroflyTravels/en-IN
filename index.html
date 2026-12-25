@@ -48,22 +48,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 
-  <!-- Preload Main Script -->
-  <link rel="preload" as="script" href="data:application/octet-stream;base64,aW1wb3J0IHsgU3RyaWN0TW9kZSB9IGZyb20gJ3JlYWN0JzsNCmltcG9ydCB7IGNyZWF0ZVJvb3QgfSBmcm9tICdyZWFjdC1kb20vY2xpZW50JzsNCmltcG9ydCBBcHAgZnJvbSAnLi9BcHAudHN4JzsNCmltcG9ydCAnLi9pbmRleC5jc3MnOw0KDQpjcmVhdGVSb290KGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyb290JykhKS5yZW5kZXIoDQogIDxTdHJpY3RNb2RlPg0KICAgIDxBcHAgLz4NCiAgPC9TdHJpY3RNb2RlPg0KKTsNCg==" />
-
-  <!-- URL Redirect Script -->
-  <script type="text/javascript">
-    (function(l) {
-      if (l.search[1] === '/' ) {
-        var decoded = l.search.slice(1).split('&').map(function(s) { 
-          return s.replace(/~and~/g, '&')
-        }).join('?');
-        window.history.replaceState(null, null,
-            l.pathname.slice(0, -1) + decoded + l.hash
-        );
-      }
-    }(window.location))
-  </script>
+  <!-- Preload Main Script via ModulePreload -->
+  <link rel="modulepreload" href="data:application/octet-stream;base64,aW1wb3J0IHsgU3RyaWN0TW9kZSB9IGZyb20gJ3JlYWN0JzsNCmltcG9ydCB7IGNyZWF0ZVJvb3QgfSBmcm9tICdyZWFjdC1kb20vY2xpZW50JzsNCmltcG9ydCBBcHAgZnJvbSAnLi9BcHAudHN4JzsNCmltcG9ydCAnLi9pbmRleC5jc3MnOw0KDQpjcmVhdGVSb290KGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyb290JykhKS5yZW5kZXIoDQogIDxTdHJpY3RNb2RlPg0KICAgIDxBcHAgLz4NCiAgPC9TdHJpY3RNb2RlPg0KKTsNCg==" />
 
   <!-- ENHANCED Structured Data (Schema.org) -->
   <script type="application/ld+json">
@@ -189,13 +175,13 @@
         "@type": "LocalBusiness",
         "name": "Aerofly Travels",
         "image": "https://aeroflytravels.github.io/en-IN/favicon.png",
-        "telephone": "+91-XXXXXXXXXX",
+        "telephone": "+91-9873809118",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "YOUR STREET ADDRESS",
+          "streetAddress": "J-281, Kartar Nagar",
           "addressLocality": "Delhi",
           "addressRegion": "Delhi",
-          "postalCode": "110XXX",
+          "postalCode": "110053",
           "addressCountry": "IN"
         },
         "url": "https://aeroflytravels.github.io/en-IN/"
@@ -204,7 +190,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {
-            "@type": "ListItem",
+            "@type": "Identity",
             "position": 1,
             "name": "Home",
             "item": "https://aeroflytravels.github.io/en-IN/"
@@ -214,23 +200,13 @@
     ]
   }
   </script>
-
-  
-  <script type="module" crossorigin src="/en-IN/assets/index-CGJi5DTu.js"></script>
-  <link rel="stylesheet" crossorigin href="/en-IN/assets/index-Dp0poi9Z.css">
+  <script type="module" crossorigin src="/en-IN/assets/index-IQH53Bf0.js"></script>
+  <link rel="stylesheet" crossorigin href="/en-IN/assets/index-B35tWyfH.css">
 </head>
 <body>
-  <div id="root"></div>
+  <!-- Root mounting mount point for React DOM -->
+  <div id="root"></div>
 
-  <!-- Google Analytics (Add your GA4 tracking code) -->
-  <!-- 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-  -->
+  <!-- Vite entry script to render application -->
 </body>
 </html>
